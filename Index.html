@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Descargador</title>
+    <style>
+        body { font-family: sans-serif; background: #121212; color: white; text-align: center; padding: 20px; }
+        input { width: 80%; padding: 10px; margin: 10px 0; border-radius: 5px; border: none; }
+        button { background: #ff9900; color: black; padding: 10px 20px; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h2>Descargador Personal</h2>
+    <input type="text" id="videoUrl" placeholder="Pega el link aquí...">
+    <br>
+    <button onclick="descargar()">Descargar Video</button>
+
+    <script>
+        function descargar() {
+            const url = document.getElementById('videoUrl').value;
+            if(!url) return alert("Pega un link");
+            
+            // Aquí se conecta con un servicio de extracción
+            // Ejemplo usando una estructura de redirección simple
+            window.location.href = `https://9xbuddy.com/process?url=${encodeURIComponent(url)}`;
+        }
+    </script>
+</body>
+  </html>
+  
